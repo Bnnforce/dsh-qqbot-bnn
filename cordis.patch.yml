@@ -1,0 +1,21 @@
+# dsh-qqbot-bnn bundle patch
+#
+# 官方 dsh-qqbot 的模块化分支：基础设施 + 模块系统。
+# 装上后 id 是 im-qqbot-bnn（不与官方 im-qqbot 冲突，可并存对比）。
+
+- insert:
+    - id: im-qqbot-bnn
+      name: 'dsh-qqbot-bnn'
+      config:
+        appId: __FROM_ENV__
+        appSecret: __FROM_ENV__
+        requireMention: true
+        textChunkLimit: 4500
+        sessionIdleTimeout: 1800000
+        maxQueue: 20
+        processingTimeoutMs: 1800000
+        historyLimit: 10
+        debug: false
+        # ── 模块系统 ──
+        modulesEnabled: true
+        modulesAutoInstall: true
